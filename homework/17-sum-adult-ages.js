@@ -5,7 +5,14 @@
 // - Nobody is an adult: return 0.
 
 function sumAdultAges(users) {
-  // your code
+  let total = 0;
+  users
+    .filter((user) => user.age >= 18)
+    .forEach((user) => {
+      total += user.age;
+    });
+    
+  return total;
 }
 
 const users = [

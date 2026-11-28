@@ -5,7 +5,13 @@
 // - Nobody matches: return [].
 
 function getNamesFromCity(users, city) {
-  // your code
+  const names = [];
+  users
+    .filter((user) => user.city === city)
+    .forEach((user) => {
+      names.push(user.name);
+    });
+  return names;
 }
 
 const users = [

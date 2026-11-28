@@ -5,7 +5,12 @@
 // - If nobody lives there, return null.
 
 function getFirstNameFromCity(users, city) {
-  // your code
+  const user = users.find((user) => user.city === city);
+  
+  if (user === undefined) {
+    return null;
+  }
+  return user.name;
 }
 
 const users = [

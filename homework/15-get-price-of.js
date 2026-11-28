@@ -5,7 +5,12 @@
 // - If there is no such product, return null.
 
 function getPriceOf(products, name) {
-  // your code
+  const product = products.find((product) => product.name === name);
+  
+  if (product === undefined) {
+    return null;
+  }
+  return product.price;
 }
 
 const products = [
