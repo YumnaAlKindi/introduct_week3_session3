@@ -5,7 +5,13 @@
 // - If there is no such user, return null.
 
 function getCityOf(users, name) {
-  // your code
+  const user = users.find((user) => user.name === name);
+
+  if (user === undefined) {
+    return null;
+  }
+  
+  return user.city;
 }
 
 const users = [

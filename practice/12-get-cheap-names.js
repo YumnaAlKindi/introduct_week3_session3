@@ -5,7 +5,13 @@
 // - Nothing matches: return [].
 
 function getCheapNames(products, limit) {
-  // your code
+  const names = [];
+  products
+    .filter((product) => product.price < limit)
+    .forEach((product) => {
+      names.push(product.name);
+    });
+  return names;
 }
 
 const products = [

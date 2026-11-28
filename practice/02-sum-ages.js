@@ -5,8 +5,15 @@
 // - Empty array: return 0.
 
 function sumAges(users) {
-  // your code
+  
+  let total = 0;
+  users.forEach((user) => {
+    total += user.age;
+  });
+  return total;
+  
 }
+
 
 const users = [
   { name: "Ann", age: 25, city: "Muscat" },

@@ -5,7 +5,7 @@
 // - A price equal to limit does not count.
 
 function getExpensiveProducts(products, limit) {
-  // your code
+  return products.filter((product) => product.price > limit);
 }
 
 const products = [
